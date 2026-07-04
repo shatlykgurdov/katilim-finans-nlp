@@ -1,0 +1,25 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files and generated outputs
+data/
+
+# Streamlit / environment
+.streamlit/
+.env
+
+# Excel / CSV outputs
+*.csv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
