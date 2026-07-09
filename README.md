@@ -453,13 +453,14 @@ Projede ileride aşağıdaki geliştirmeler yapılabilir:
 
 ## Proje Ekibi
 
-TMV ManasAI Participation Banking NLP Project
+**Takım Adı:** TMV ManasAI  
+**Yarışma:** TEKNOFEST 2026 Yapay Zeka Dil Ajanları Yarışması - 2. Senaryo  
+**Etiket:** BilişimVadisi2026
 
 Copyright 2026 TMV ManasAI Team
 
-This project was developed for the TEKNOFEST 2026 Artificial Intelligence Language Agents Competition, Scenario 2.
 
-Project Team:
+Takım üyeleri:
 - Shatlyk Gurdov — Team Captain / ICT Teacher / Technical Development
 - Danish Mujeeb — Mathematics Teacher / Analytical Thinking and Comparison Logic
 - Abdulhamid Muhammad — ICT Teacher / Technical and Educational Support
