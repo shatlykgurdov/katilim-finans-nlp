@@ -453,19 +453,30 @@ Projede ileride aşağıdaki geliştirmeler yapılabilir:
 
 ## Proje Ekibi
 
-**TMV ManasAI**
+TMV ManasAI Participation Banking NLP Project
 
-IEI Sapat okulları bünyesinde, Turkish Maarif Foundation altında çalışan öğretmenlerden oluşan bir ekip.
+Copyright 2026 TMV ManasAI Team
 
-Ekip üyeleri:
+This project was developed for the TEKNOFEST 2026 Artificial Intelligence Language Agents Competition, Scenario 2.
 
-- Shatlyk Gurdov — ICT Teacher / Team Captain
-- Danish Mujeeb — Mathematics Teacher
-- Abdulhamid Muhammad — ICT Teacher
-- Saima Jabeen — Teacher
+Project Team:
+- Shatlyk Gurdov — Team Captain / ICT Teacher / Technical Development
+- Danish Mujeeb — Mathematics Teacher / Analytical Thinking and Comparison Logic
+- Abdulhamid Muhammad — ICT Teacher / Technical and Educational Support
+- Saima Jabeen — Teacher / Educational, Documentation, and Presentation Support
 
----
+The project uses open-source Python libraries and is designed as an open-source, on-premise-compatible prototype.
+
+## Veri Politikası
+
+Bu projede üretilen `data/` klasörü GitHub deposuna yüklenmemektedir. Veri dosyaları, `pipeline_calistir.py` çalıştırıldığında katılım bankalarının resmi web sitelerinden otomatik olarak yeniden oluşturulur.
+
+Bu yaklaşım sayesinde repository içinde yalnızca kaynak kodlar, dokümantasyon ve veri üretim süreci paylaşılmaktadır.
 
 ## Lisans
 
-Bu proje eğitim, araştırma ve prototip geliştirme amacıyla hazırlanmıştır.
+Bu proje Apache License 2.0 lisansı ile açık kaynak olarak paylaşılmaktadır.
+
+Proje, TEKNOFEST 2026 Yapay Zeka Dil Ajanları Yarışması 2. Senaryo kapsamında geliştirilmiştir. Kaynak kodlar, dokümantasyon ve proje bileşenleri açık kaynak kullanım yaklaşımına uygun olarak paylaşılmaktadır.
+
+Copyright 2026 TMV ManasAI Team.
